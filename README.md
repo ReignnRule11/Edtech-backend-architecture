@@ -1,2 +1,2 @@
-# Edtech-backend-architecture
+# Edtech Backend Architecture  Production-grade Django backend architecture demonstrating scalable SaaS and EdTech system design.  ## Stack  - Django + Django REST Framework - PostgreSQL - JWT Authentication - Docker & Docker Compose - Nginx Reverse Proxy - Gunicorn - GitHub Actions CI/CD  ## Architecture Highlights  - Modular domain-driven app structure - Custom user model from inception - Service layer abstraction - Environment-separated settings - Containerized production deployment - Stateless JWT auth for SPA/mobile clients# Edtech-backend-architecture
 Production-grade Django backend architecture with JWT auth, Postgres, Docker, Nginx, and CI/CD. Designed for scalable SaaS and EdTech platforms.
